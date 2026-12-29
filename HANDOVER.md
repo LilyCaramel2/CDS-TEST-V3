@@ -1,11 +1,11 @@
 # Caramel Digital Studio — UI Handover Lock
 
-**Owner:** Lily Godden  
-**Business:** Caramel Digital Studio  
-**Location:** Fish Hoek, Cape Town  
-**Email:** carameldigitalcontent@gmail.com  
-**Phone:** 076 612 5035  
-**Current workspace:** `/home/ubuntu/cds-test-v3`  
+**Owner:** Lily Godden
+**Business:** Caramel Digital Studio
+**Market:** International / global
+**Email:** carameldigitalcontent@gmail.com
+**Phone:** owner-controlled; not published in the international public route
+**Current workspace:** `/home/ubuntu/cds-test-v3`
 **Status:** visual exploration only; not fully approved; not deployed from this workspace.
 
 ## Core instruction
@@ -24,7 +24,7 @@ The user specifically rejected a design where the green and yellow exist only as
 
 ## Current visual direction
 
-The live site at carameldigitalstudio.com is the brand source of truth. The test site must align to it:
+V3 is the international/global CDS site. Keep South African-local market copy, ZAR pricing, Capitec wording and PayFast wording out of the active V3 public identity. The final global production domain and international commercial values remain owner-controlled; do not invent them.
 
 - Near-navy background with restrained pink and yellow atmospheric glows.
 - Outfit is the primary typeface for navigation, headings, body copy and buttons.
@@ -118,7 +118,7 @@ Every internal HTML link was previously checked and returned successfully in the
 - Summer Launch Special page uses 50% founding-client pricing.
 - Campaign dates: June 26–July 26, 2026.
 - Summer Launch Special CTA must remain visible from the main site.
-- Contact details remain: carameldigitalcontent@gmail.com, 076 612 5035, Fish Hoek, Cape Town.
+- The international contact route is owner-controlled and must not inherit South African location or payment assumptions.
 - Do not deploy or commit without explicit approval of the final visual direction.
 
 ## Copy status
@@ -143,6 +143,10 @@ These are local screenshots only.
 
 Render the actual Contact form at a tall mobile viewport with normal placeholders and one focused field. Confirm visually that yellow placeholders and green focus treatment are visible. Then review whether the same green/yellow role placeholders are visible in About and Services content sections. Do not change copy, deploy, or add new pages during that check.
 
-## Approved pricing structure
+## Existing local pricing material
+
+The ZAR pricing below is historical/local-market material found in this repository and must not be treated as the active international V3 commercial model until Lily re-approves its use for V3.
+
+## Existing pricing structure
 
 Approved website pricing: Landing Page R1,750 launch / R3,500 standard; Compact Site R3,500 / R7,000; Starter Presence R5,200 / R10,400; Growth Brand Site R8,500 / R17,000; Authority Site R17,500 / R35,000. Approved monthly launch tiers: Essential Care R450; Managed Care R900; Care + SEO Growth R1,500; SEO Authority R2,500. Standard monthly tiers: R900; R1,800; R3,000; R5,000. This replaces the previous 19%-based test ladder.
